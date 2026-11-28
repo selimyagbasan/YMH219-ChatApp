@@ -29,9 +29,9 @@ TCP/IP üzerinden çalışan, sunucu ve istemciden oluşan temel sohbet uygulama
 - Hataların uygulama kapanmadan bildirilmesi
 
 ## Ekran Görüntüleri
-![Sunucu ekranı ve istemci listesi]![alt text](<Ekran görüntüsü 2026-11-28 200408.png>)
+![alt text](<Ekran görüntüsü 2026-11-28 200408.png>)
 
-![İstemciler arası mesajlaşma]![alt text](<Ekran görüntüsü 2026-11-28 200050.png>)
+![alt text](<Ekran görüntüsü 2026-11-28 200050.png>)
 
 ## Bilinen Sınırlamalar / Geliştirme Notları
 - Mesajlar şifrelenmez; yalnızca güvenilen yerel ağda kullanılmalıdır.
